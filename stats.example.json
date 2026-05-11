@@ -1,0 +1,14 @@
+{
+  "76561198000000000": {
+    "nickname": "PlayerOne",
+    "kills": 25,
+    "deaths": 10,
+    "playtime": 36000
+  },
+  "76561198000000001": {
+    "nickname": "PlayerTwo",
+    "kills": 7,
+    "deaths": 14,
+    "playtime": 7200
+  }
+}
